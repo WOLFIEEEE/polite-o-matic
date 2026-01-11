@@ -1,0 +1,61 @@
+{
+  "polite": {
+    "softeners": [
+      "perhaps",
+      "maybe",
+      "if possible",
+      "I wonder if",
+      "would it be possible",
+      "I'd appreciate if",
+      "could you",
+      "would you mind"
+    ],
+    "removals": [
+      "you must",
+      "you have to",
+      "you need to",
+      "do this now",
+      "immediately"
+    ],
+    "replacements": {
+      "no": "I'm afraid that won't be possible",
+      "wrong": "that might not be correct",
+      "bad": "could be improved",
+      "terrible": "needs significant improvement"
+    }
+  },
+  "direct": {
+    "removals": [
+      "perhaps",
+      "maybe",
+      "if possible",
+      "I wonder if",
+      "would it be possible",
+      "I'd appreciate if",
+      "sorry to bother you",
+      "if it's not too much trouble"
+    ],
+    "replacements": {
+      "could you": "please",
+      "would you mind": "please",
+      "I wonder if": "",
+      "if possible": ""
+    }
+  },
+  "conflict_safe": {
+    "blame_removals": [
+      "you did",
+      "you caused",
+      "your fault",
+      "you should have",
+      "you didn't"
+    ],
+    "softeners": [
+      "I understand",
+      "I see",
+      "it seems",
+      "perhaps we could"
+    ]
+  }
+}
+
