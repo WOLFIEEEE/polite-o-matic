@@ -56,7 +56,13 @@ module.exports = {
   performance: {
     maxAssetSize: 2000000,
     maxEntrypointSize: 2000000,
-    hints: 'warning'
-  }
+    hints: false
+  },
+  stats: {
+    warnings: false
+  },
+  ignoreWarnings: [
+    /node_modules/
+  ]
 };
 
